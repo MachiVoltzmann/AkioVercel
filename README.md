@@ -160,5 +160,3 @@ Trong `js/api.js`: `API_MODE = 'server'` (mặc định khi nộp) hoặc `'mock
 | **Dương Thịnh** | Frontend Developer | Thiết kế Layout/Figma phong cách Nitori, code UI Giỏ hàng, Checkout, Bộ lọc/Search, tương tác DOM/JS | Chuyên sâu hoàn thiện UI/UX |
 | **Thành Phan** | Backend Developer 1 | Xây dựng Server, thiết kế Data Model giả lập (JSON/Mock), Quản lý Session Giỏ hàng, Cookie đơn hàng & API Catalog | Phụ trách Session Cart & Catalog |
 | **Đức Phúc** | Backend Developer 2 | Xử lý Flow đặt hàng (Checkout), Validate form, Xử lý Session Auth/Thông tin khách, Search/Filter Logic & Bug Fixing | Phụ trách Session Order/Auth & Xử lý lỗi |
-#   A k i o V e r c e l  
- 
