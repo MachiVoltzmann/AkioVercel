@@ -1,0 +1,17 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and env files
+*.log
+.env
+
+# In case npm tools are added later
+node_modules/
+
+# Tài khoản người dùng (dữ liệu thật, không đưa lên Git)
+backend/data/
+public/
+.vercel/
